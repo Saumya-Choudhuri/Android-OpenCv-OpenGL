@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edge Viewer Web</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Processed Frame Preview</h1>
+        <p>A lightweight web monitor for the Android edge detector pipeline.</p>
+      </header>
+      <section class="frame-wrapper">
+        <img id="processed-frame" class="frame-image" src="" alt="Processed frame" />
+        <aside class="overlay">
+          <div class="overlay-item">FPS: <span id="fps-value">--</span></div>
+          <div class="overlay-item">Resolution: <span id="resolution-value">--</span></div>
+          <div class="overlay-item">Last updated: <span id="timestamp-value">--</span></div>
+        </aside>
+      </section>
+      <footer>
+        <small>Connect this page to a transport layer (REST/WebSocket) to receive live frames.</small>
+      </footer>
+    </main>
+    <script type="module" src="assets/viewer.js"></script>
+  </body>
+</html>
